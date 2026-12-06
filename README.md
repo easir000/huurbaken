@@ -1,9 +1,9 @@
 ﻿
 ---
 
-### 📄 Part 1: The `README.md` File
+### 📄 The `README.md` File
 
-Create or overwrite the `README.md` file in your project root (`C:\Marstark\huurbaken\README.md`) with this exact content:
+
 
 ```markdown
 # Huurbaken Website
