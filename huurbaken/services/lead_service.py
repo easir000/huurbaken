@@ -1,0 +1,1 @@
+﻿# Lead capture business logic
