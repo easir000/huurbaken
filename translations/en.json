@@ -1,4 +1,100 @@
-﻿{
-  "nav": {"home": "Home", "howItWorks": "How it works", "about": "About us", "contact": "Contact"},
-  "hero": {"title": "We buy your rented property directly from you", "subtitle": "Fast, fair, and hassle-free.", "cta": "Sell your property"}
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How it works",
+    "about": "About us",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "We buy your rented property directly from you",
+    "subtitle": "Fast, fair, and hassle-free. Receive a fair price for your rental property.",
+    "cta": "Sell your property",
+    "postal_placeholder": "Enter your postal code",
+    "get_valuation": "Get my free valuation",
+    "no_obligation": "Free & non-binding • Response within 24h"
+  },
+  "trust": {
+    "rating": "4.8/5 on Trustpilot",
+    "properties": "350+ properties bought",
+    "years": "12 years of experience"
+  },
+  "benefits": {
+    "title": "Why owners choose Huurbaken",
+    "items": [
+      {
+        "title": "Direct sale",
+        "description": "No agents, no commissions. We buy straight from you."
+      },
+      {
+        "title": "Cash in 2 weeks",
+        "description": "A fast, guaranteed process. No waiting for buyers."
+      },
+      {
+        "title": "Fair market price",
+        "description": "Transparent valuation based on real market data."
+      },
+      {
+        "title": "Zero hassle",
+        "description": "We handle all paperwork, notary and transfer costs."
+      }
+    ]
+  },
+  "process": {
+    "title": "How it works",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Tell us about your property",
+        "description": "Share a few details. Takes 2 minutes."
+      },
+      {
+        "number": "2",
+        "title": "Free valuation",
+        "description": "Our experts assess it and make a fair offer."
+      },
+      {
+        "number": "3",
+        "title": "Accept the offer",
+        "description": "Happy? We arrange everything for you."
+      },
+      {
+        "number": "4",
+        "title": "Receive your money",
+        "description": "Payment within 2 weeks. Simple."
+      }
+    ]
+  },
+  "form": {
+    "title": "Sell your property to Huurbaken",
+    "subtitle": "Fill in the form and we'll contact you within 24 hours.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Property address",
+    "propertyType": "Property type",
+    "message": "Extra info (optional)",
+    "types": [
+      "Apartment",
+      "Single-family home",
+      "Semi-detached",
+      "Terraced house",
+      "Detached house",
+      "Other"
+    ],
+    "select": "Select a type...",
+    "submit": "Request my free valuation",
+    "success": "Thank you! We received your request and will contact you within 24 hours.",
+    "ref": "Your reference"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "cookie": {
+    "text": "We use cookies to improve your experience and for analytics.",
+    "accept": "Accept all",
+    "reject": "Reject",
+    "learn": "Privacy Policy"
+  }
 }

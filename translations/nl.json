@@ -1,4 +1,100 @@
-﻿{
-  "nav": {"home": "Home", "howItWorks": "Hoe het werkt", "about": "Over ons", "contact": "Contact"},
-  "hero": {"title": "Wij kopen uw verhuurde woning direct van u", "subtitle": "Snel, eerlijk en zonder gedoe.", "cta": "Verkoop uw woning"}
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "Hoe het werkt",
+    "about": "Over ons",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Wij kopen uw verhuurde woning direct van u",
+    "subtitle": "Snel, eerlijk en zonder gedoe. Ontvang een eerlijke prijs voor uw huurwoning.",
+    "cta": "Verkoop uw woning",
+    "postal_placeholder": "Voer uw postcode in",
+    "get_valuation": "Gratis waardebepaling",
+    "no_obligation": "Gratis & vrijblijvend • Antwoord binnen 24u"
+  },
+  "trust": {
+    "rating": "4,8/5 op Trustpilot",
+    "properties": "350+ woningen aangekocht",
+    "years": "12 jaar ervaring"
+  },
+  "benefits": {
+    "title": "Waarom eigenaren voor Huurbaken kiezen",
+    "items": [
+      {
+        "title": "Directe verkoop",
+        "description": "Geen makelaars, geen provisies. Wij kopen rechtstreeks van u."
+      },
+      {
+        "title": "Geld binnen 2 weken",
+        "description": "Een snel en gegarandeerd proces. Geen wachten op kopers."
+      },
+      {
+        "title": "Eerlijke marktprijs",
+        "description": "Transparante waardering op basis van echte marktinformatie."
+      },
+      {
+        "title": "Zonder gedoe",
+        "description": "Wij regelen alle paperwork, notaris en overdrachtskosten."
+      }
+    ]
+  },
+  "process": {
+    "title": "Hoe werkt het?",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Vertel over uw woning",
+        "description": "Deel een paar gegevens. Duurt 2 minuten."
+      },
+      {
+        "number": "2",
+        "title": "Gratis waardebepaling",
+        "description": "Onze experts beoordelen en doen een eerlijk aanbod."
+      },
+      {
+        "number": "3",
+        "title": "Accepteer het aanbod",
+        "description": "Akkoord? Wij regelen alles voor u."
+      },
+      {
+        "number": "4",
+        "title": "Ontvang uw geld",
+        "description": "Betaling binnen 2 weken. Eenvoudig."
+      }
+    ]
+  },
+  "form": {
+    "title": "Verkoop uw woning aan Huurbaken",
+    "subtitle": "Vul het formulier in en wij nemen binnen 24 uur contact met u op.",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "address": "Adres van de woning",
+    "propertyType": "Type woning",
+    "message": "Extra info (optioneel)",
+    "types": [
+      "Appartement",
+      "Eengezinswoning",
+      "Twee-onder-een-kap",
+      "Rijtjeshuis",
+      "Vrijstaande woning",
+      "Anders"
+    ],
+    "select": "Kies een type...",
+    "submit": "Vraag gratis waardebepaling aan",
+    "success": "Bedankt! Wij hebben uw aanvraag ontvangen en nemen binnen 24 uur contact met u op.",
+    "ref": "Uw referentie"
+  },
+  "footer": {
+    "rights": "Alle rechten voorbehouden",
+    "privacy": "Privacybeleid",
+    "terms": "Algemene voorwaarden"
+  },
+  "cookie": {
+    "text": "Wij gebruiken cookies om uw ervaring te verbeteren en voor analyse.",
+    "accept": "Accepteer alles",
+    "reject": "Weigeren",
+    "learn": "Privacybeleid"
+  }
 }
