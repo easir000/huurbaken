@@ -1,7 +1,4 @@
-﻿Here is the complete package to finish your submission. 
-
-First, we will create the professional **README.md** for your GitHub repo. Then, you will use the **Submission Email** to send it to the hiring team.
-
+﻿
 ---
 
 ### 📄 Part 1: The `README.md` File
